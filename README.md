@@ -1,5 +1,6 @@
 # Platen
 
+> **Archived proof of concept.** This repository is no longer maintained and is provided "as is", without warranty or support. It shows that PDF inspection, editing, accessibility checks and review can be done locally with open-source software, instead of buying a commercial PDF suite. **Alternatives:** [PdfCraft](https://github.com/storytold/pdfcraft), [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF), [PDF Arranger](https://github.com/pdfarranger/pdfarranger), [veraPDF](https://verapdf.org/), [PAC](https://pac.pdf-accessibility.org/). See [Alternatives](#alternatives).
 
 Platen is a local-first PDF workbench with a browser UI, a CLI, and a
 token-authenticated loopback host. It keeps source documents immutable and
@@ -12,13 +13,14 @@ engines at runtime.
 <details>
 <summary>Status and limitations</summary>
 
-**Development paused; independent prototype.** I developed Platen independently
-alongside my main professional work. It remains a prototype and a starting point for
-adaptation, rather than a ready-to-use PDF product.
-[PdfCraft](https://github.com/storytold/pdfcraft) follows almost the same idea and is
-a working product; if you need a working tool, use PdfCraft. Until further notice I
-will not develop Platen further as a product. This repository stays available as-is
-for reference. I enjoyed the ride nonetheless.
+**Project status: archived proof of concept.** Platen shows that PDF inspection,
+editing, accessibility checks and review can be done locally with open-source
+software, instead of buying a commercial PDF suite. It is no longer maintained and is
+provided "as is", without warranty or support. It remains a prototype, not a
+ready-to-use PDF product. [PdfCraft](https://github.com/storytold/pdfcraft) follows
+almost the same idea and is a working product; if you need a working tool, use it.
+Review and test Platen before reuse; responsibility for any adaptation and use lies
+with you.
 
 **Disclaimer.** Review and validate derived documents before relying on them. The
 capability and validation limits below still apply, including those for accessibility,
@@ -27,10 +29,9 @@ your use.
 
 </details>
 
-`0.3.0-alpha.1` is a public-alpha candidate and, with development paused, will
-not be published as a release. Interfaces, output contracts, and capability
-classifications are unstable. Use independent review before relying on any
-output in unattended or production work.
+Version `0.3.0-alpha.1` was never published as a release. Interfaces, output
+contracts, and capability classifications are unstable. Use independent review
+before relying on any output in unattended or production work.
 
 ## How it works
 
@@ -166,6 +167,18 @@ tag, publish, sign, notarize, or distribute a release.
 See [CONTRIBUTING.md](CONTRIBUTING.md). Do not include private PDFs, extracted
 text, credentials, certificates, or private keys in public issues. Follow the
 private reporting process in [SECURITY.md](SECURITY.md) for vulnerabilities.
+
+## Alternatives
+
+These projects are maintained and cover parts of the same ground.
+
+| Project | What it is | Type | Link |
+| --- | --- | --- | --- |
+| PdfCraft | Open-source PDF reader and editor in Rust; follows almost the same idea as Platen | open source | [GitHub](https://github.com/storytold/pdfcraft) |
+| Stirling-PDF | Self-hosted PDF tools | open source | [GitHub](https://github.com/Stirling-Tools/Stirling-PDF) |
+| PDF Arranger | Merge, split, rotate and reorder PDF pages | open source | [GitHub](https://github.com/pdfarranger/pdfarranger) |
+| veraPDF | PDF/A and PDF/UA validator | open source | [verapdf.org](https://verapdf.org/) |
+| PAC | PDF/UA and WCAG checker for Windows | freeware | [pac.pdf-accessibility.org](https://pac.pdf-accessibility.org/) |
 
 ## License
 

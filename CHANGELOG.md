@@ -4,6 +4,10 @@ This file records public-facing changes to Platen. The project follows
 semantic versioning for release identifiers, but alpha releases may change
 interfaces and output contracts without backward compatibility.
 
+## Archived (2026-12-07)
+
+- Archived. The repository is no longer maintained; see ARCHIVE.md.
+
 ## Source audit fixes (2026-11-02)
 
 - ZIP-based inputs (Office, OpenDocument, review exchange, comparison packages)
